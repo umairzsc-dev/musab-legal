@@ -14,10 +14,10 @@ Application **Musab** (Android), éditée par Umair SHAHBAZ.
 ## Ce qui est supprimé
 - votre compte d'authentification (Firebase) : identifiant, e-mail, nom et photo du compte Google ;
 - votre fiche utilisateur et l'historique de vos crédits gratuits sur nos serveurs ;
-- vos demandes d'accès et vos rôles dans l'espace des mosquées et chaînes.
+- vos demandes d'accès et vos rôles dans l'espace des mosquées et chaînes ;
+- vos votes sur les restaurants.
 
 ## Ce qui n'est pas supprimé automatiquement
-- **Vos votes sur les restaurants** : la suppression du compte ne les efface pas encore automatiquement. Demandez-le par e-mail à l'adresse ci-dessus et nous les effacerons.
 - **Les journaux techniques** (sans le contenu de vos questions) : effacés au bout de 30 jours.
 - **Les données enregistrées sur votre téléphone** (pratiques, notes, historique de conversation, preuves d'acceptation) : elles ne quittent pas votre téléphone ; elles sont effacées en désinstallant l'application ou en vidant ses données.
 
